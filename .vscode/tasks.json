@@ -1,0 +1,44 @@
+{
+    // See https://go.microsoft.com/fwlink/?LinkId=733558
+    // for the documentation about the tasks.json format
+    "version": "2.0.0",
+    "tasks": [
+      {
+        "label": "Genesis Build (Debug)",
+        "type": "shell",
+        "windows": {
+            //D:\SGDK\bin\make.exe -f D:\SGDK\makefile.gen debug 
+            "command": "${env:GDK}\\bin\\make.exe -f ${env:GDK}\\makefile.gen debug",
+           },
+        "group": {
+          "kind": "build",
+          "isDefault": false
+        }
+      },
+      {
+        "label": "Genesis Build (Release)",
+        "type": "shell",
+        "windows": {
+            //D:\SGDK\bin\make.exe -f D:\SGDK\makefile.gen debug 
+            "command": "${env:GDK}\\bin\\make.exe -f ${env:GDK}\\makefile.gen release",
+            "command2": "C:\\Users\\gandy\\MEGADRIVE\\blastem-win32-0.6.2\\blastem-win32-0.6.2\\blastem.exe C:\\Users\\gandy\\MEGADRIVE\\game\\out\\rom.bin"
+           },
+        "group": {
+          "kind": "build",
+          "isDefault": false
+        }
+      },
+      {
+        "label": "Genesis Build (Clean)",
+        "type": "shell",
+        "windows": {
+            //D:\SGDK\bin\make.exe -f D:\SGDK\makefile.gen debug 
+            "command": "${env:GDK}\\bin\\make.exe -f ${env:GDK}\\makefile.gen clean",
+           },
+        "group": {
+          "kind": "build",
+          "isDefault": false
+        }
+      },
+    ]
+  }
